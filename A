@@ -1,0 +1,4 @@
+import webbrowser
+def open_youtube(): 
+"""Opens YouTube in the default web browser.""" 
+url = "https://www.youtube.com" webbrowser.open(url) # Call the function open_youtube()
